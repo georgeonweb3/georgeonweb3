@@ -1,12 +1,30 @@
-- 👋 Hi, I’m @georgeonweb3
-- 👀 I’m interested in making connections
-- 🌱 I’m currently learning 
-- 💞️ I’m looking to collaborate on a startup project
-- 📫 you can reach me on twitter: crayfishguy67
-- 😄 Pronouns: he
-- ⚡ Fun fact: I'm shy🤭
+0xcrypt0whale 
 
-<!---
-georgeonweb3/georgeonweb3 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Web3 Builder | Farcaster Ecosystem | Mobile-First Dev
+
+I build decentralized tools and SocialFi experiments, specializing in the Farcaster ecosystem and Base network. Most of my work is crafted directly from an Android environment (Termux/Replit), pushing the boundaries of what’s possible in a mobile-only workflow.
+
+
+🛠️ What I'm Building:
+
+Gas Prophet: A Farcaster miniapp for real-time gas tracking on ETH & Celo.
+
+Sentience Protocol: Autonomous liquidity "Sentinels" on Base.
+
+Pond Bot Detection: Research and tools for identifying Sybil behavior on bounty platforms.
+
+Crypto Heat Index: A Node.js oracle built for the SEDA testnet.
+
+⚡ Tech Stack
+Languages: TypeScript, JavaScript, Python, Solidity.
+
+Tools: Replit, Termux, Neynar SDK, Viem/Ethers.
+
+Networks: Base, Ethereum, Celo.
+
+🤝 Connect with Me
+Warpcast: [@georgeonweb3](https://farcaster.com/georgeonweb3)
+
+Twitter Handle: georgeonweb3 / 0xcrypt0whale
+
+Building at the intersection of myth-tech and decentralized finance.
